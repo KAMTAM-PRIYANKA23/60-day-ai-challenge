@@ -1,152 +1,50 @@
-\# 🚀 60 Days of AI Building Challenge
+# 60 Days of AI Building
 
+> A personal learning challenge focused on building software and strengthening engineering skills.
 
+![Learning](https://img.shields.io/badge/Journey-60_Day_Challenge-blue)
+![Status](https://img.shields.io/badge/Status-In_Progress-orange)
 
-\## About Me
+## About the Challenge
 
+Inspired by the AB Talks Claude Challenge, this repository documents my exploration of AI-assisted development, prompt engineering and practical software building.
 
+## Learning Goals
 
-Hi, I'm Priyanka.
+- Improve React development skills.
+- Strengthen Java and data structures knowledge.
+- Explore prompt engineering.
+- Build practical software projects.
+- Develop effective Git and GitHub workflows.
+- Maintain a consistent learning routine.
 
+## Progress Tracker
 
+| Milestone | Recorded Status |
+| --- | --- |
+| Day 1 — AI Prompt Generator | Reported completed |
+| Days 2–4 | Activities reported; details pending |
+| Remaining challenge | Documentation pending |
 
-This repository documents my 60-day journey of learning, building, and growing with AI-assisted development.
+## Development Approach
 
+Learn a concept, implement a solution, review the implementation and document the outcome.
 
+## Expected Outcomes
 
-My goal is to improve my technical skills, build real-world projects, strengthen my GitHub portfolio, and learn how to use AI effectively in software development.
+A stronger technical foundation, improved development workflows and a collection of practical learning projects.
 
+Completion records will be updated as supporting project details become available.
 
 
-\---
+---
 
+## Author
 
+**Kamtam Priyanka**
 
-\## Goals
+B.Tech — Computer Science & Information Technology  
+KLH University
 
-
-
-\* Learn AI-assisted development
-
-\* Improve React development skills
-
-\* Strengthen Java and DSA knowledge
-
-\* Build and complete practical projects
-
-\* Learn prompt engineering
-
-\* Document my learning publicly
-
-\* Develop consistency and discipline
-
-
-
-\---
-
-
-
-\## Challenge Rules
-
-
-
-Every day I will:
-
-
-
-1\. Build or improve something
-
-2\. Learn at least one new concept
-
-3\. Push code to GitHub
-
-4\. Document progress
-
-5\. Share important milestones
-
-
-
-\---
-
-
-
-\## Progress Tracker
-
-
-
-| Day   | Project             | Status      |
-
-| ----- | ------------------- | ----------- |
-
-| Day 1 | AI Prompt Generator | ✅ Completed |
-
-| Day 2 | Coming Soon         | ✅ Completed |
-
-| Day 3 | Coming Soon         | ✅ Completed |
-
-| Day 4 | Coming Soon         | ✅ Completed |
-
-| Day 5 | Coming Soon         | ⏳           |
-
-
-
-\---
-
-
-
-\## Skills I Want To Improve
-
-
-
-\* React
-
-\* Java
-
-\* Data Structures \& Algorithms
-
-\* AI Tools
-
-\* Prompt Engineering
-
-\* Git \& GitHub
-
-\* Problem Solving
-
-
-
-\---
-
-
-
-\## Expected Outcome
-
-
-
-By the end of 60 days, I aim to:
-
-
-
-\* Build multiple projects
-
-\* Maintain a strong GitHub streak
-
-\* Create a portfolio of work
-
-\* Improve my development workflow
-
-\* Become more confident in AI-assisted software development
-
-
-
-\---
-
-
-
-\## Connect With Me
-
-
-
-This repository serves as a public record of my learning journey and progress.
-
-
-
+[GitHub Portfolio](https://github.com/KAMTAM-PRIYANKA23) |
+[LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
